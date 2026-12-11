@@ -1,0 +1,7 @@
+# Render Blueprint: static company website -> https://carnot.onrender.com
+services:
+  - type: web
+    name: carnot
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./
